@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": 1776418139467,
+      "fullname": "ziyovuddin",
+      "phone": "881134002",
+      "address": "Chinoz tumani",
+      "birth": "02.09.2002",
+      "job": "Oliy",
+      "experience": "yo'q",
+      "country": "istanbul"
+    },
+    {
+      "id": 1776418633824,
+      "fullname": "Ziyovuddinbekmuratov",
+      "phone": "881134002",
+      "address": "Chinoz tumani",
+      "birth": "02.09.2002",
+      "job": "Kompyuter",
+      "experience": "yo'q",
+      "country": "istanbul"
+    },
+    {
+      "id": 1776418974630,
+      "fullname": "O'tkirov Lazizjon Shuhrat o'g'li",
+      "phone": "94-404-68-77",
+      "address": "Chinoz tumani",
+      "birth": "22.09.1997",
+      "job": "ishchi",
+      "experience": "yoq",
+      "country": "Turkiya"
+    },
+    {
+      "id": 1776420169654,
+      "fullname": "Bekmu",
+      "phone": "+998881134002",
+      "district": "Chinoz tumani?",
+      "mfy": "Yallama",
+      "street": "k",
+      "house": "97",
+      "language": "Ingiz tili",
+      "goal": "Pul",
+      "problem": "nd"
+    },
+    {
+      "id": 1776420974442,
+      "fullname": "Ziyovuddin Bekmuratov",
+      "phone": "+998881134002",
+      "district": "Chinoz tumani",
+      "mfy": "Yallama MFY",
+      "street": "Ochamayli ko'chasi",
+      "house": "21 uy",
+      "language": "Ingliz tili",
+      "problem": "yo'q",
+      "goal": "Pul"
+    },
+    {
+      "id": 1776421975979,
+      "fullname": "Ziyovuddin",
+      "phone": "881134002",
+      "district": "Chinoz tumani",
+      "mfy": "Ochamayli MFY",
+      "street": "Ochamayli 1",
+      "house": "26-uy",
+      "language": "Rus tili",
+      "problem": "Yoq",
+      "goal": "Pul"
+    },
+    {
+      "id": 1776421995082,
+      "fullname": "O'tkirov Laziz",
+      "phone": "998944046877",
+      "district": "Chinoz tumani",
+      "mfy": "Afg'on mfy",
+      "street": "Ziyokor",
+      "house": "70",
+      "language": "Rus tili",
+      "problem": "Yo'q",
+      "goal": "Ishlash"
+    },
+    {
+      "id": 1776431997580,
+      "fullname": "Bekmuratov Ziyovuddin",
+      "phone": "998881134002",
+      "district": "CHINOZ TUMANI",
+      "mfy": "OCHAMAYLI",
+      "street": "Yallama",
+      "house": "56",
+      "language": "Ha ingliz tili",
+      "salary": "200000",
+      "problem": "Yoq",
+      "goal": "Hja"
+    },
+    {
+      "id": 1776432769015,
+      "created_at": "17/04/2026, 18:32",
+      "fullname": "Sjnsns",
+      "phone": "998881134002",
+      "district": "Nznznz",
+      "mfy": "Jjzjsmz",
+      "street": "Mmzmzm",
+      "house": "Jzjjzjjz",
+      "language": "Msmmzmz",
+      "salary": "Skskks",
+      "problem": "Sjkksk",
+      "goal": "Kzkkz"
+    },
+    {
+      "id": 1776432770551,
+      "created_at": "17/04/2026, 18:32",
+      "fullname": "Sjnsns",
+      "phone": "998881134002",
+      "district": "Nznznz",
+      "mfy": "Jjzjsmz",
+      "street": "Mmzmzm",
+      "house": "Jzjjzjjz",
+      "language": "Msmmzmz",
+      "salary": "Skskks",
+      "problem": "Sjkksk",
+      "goal": "Kskw"
+    }
+  ]
+}
